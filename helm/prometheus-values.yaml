@@ -1,0 +1,11 @@
+grafana:
+  enabled: true
+  adminUser: admin
+  adminPassword: changeme123
+  sidecar:
+    dashboards:
+      enabled: true
+
+prometheus:
+  prometheusSpec:
+    retention: "7d"
